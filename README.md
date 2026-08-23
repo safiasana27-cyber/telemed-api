@@ -98,5 +98,5 @@ curl -X POST localhost:5000/api/v1/appointments -H "Authorization: Bearer $PATIE
 
 ## Réponses aux questions 
 
-Voir `REFLEXION.md`.
+Voir `REPONSE_QUESTION.md`.
 
