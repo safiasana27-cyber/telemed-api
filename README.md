@@ -96,6 +96,7 @@ curl -X POST localhost:5000/api/v1/appointments -H "Authorization: Bearer $PATIE
 # Cas d'erreur : re-réserver le même créneau -> 409
 ```
 
-## Réponses aux questions de réflexion
+## Réponses aux questions 
 
 Voir `REFLEXION.md`.
+
